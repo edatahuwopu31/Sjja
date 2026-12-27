@@ -23,9 +23,9 @@ jobs:
           import time
           from concurrent.futures import ThreadPoolExecutor, as_completed
 
-          URL = "https://dekkoisho.com/"
-          TOTAL_REQUESTS = 1000000
-          MAX_WORKERS = 1000
+          URL = "https://dekkoisho.com/products/"
+          TOTAL_REQUESTS = 10000000
+          MAX_WORKERS = 10000
 
           stats = {}
 
