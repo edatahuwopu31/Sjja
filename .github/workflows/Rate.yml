@@ -23,7 +23,7 @@ jobs:
           import time
           from concurrent.futures import ThreadPoolExecutor, as_completed
 
-          URL = "https://dekkoisho.com/resources/"
+          URL = "https://youtube.com/shorts/6L50JZwYW-s?feature=share"
           TOTAL_REQUESTS = 10000000
           MAX_WORKERS = 10000
 
