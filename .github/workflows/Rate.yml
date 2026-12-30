@@ -23,7 +23,7 @@ jobs:
           import time
           from concurrent.futures import ThreadPoolExecutor, as_completed
 
-          URL = "http://www.mic.edu.bd/"
+          URL = "https://iscm.edu.bd/"
           TOTAL_REQUESTS = 10000000
           MAX_WORKERS = 10000
 
